@@ -77,7 +77,27 @@ export default function Footer() {
           <Link href={amenityPath("kids", lang)}>{lang === "sr" ? "Za porodice sa decom" : lang === "de" ? "Familienfreundlich" : "Family friendly"}</Link>
           <Link href={amenityPath("wellness", lang)}>{lang === "sr" ? "Sa wellness sadržajem" : lang === "de" ? "Mit Wellness" : "With wellness"}</Link>
         </div>
-        <div style={{ borderTop: "1px solid rgba(255,255,255,.12)", marginTop: 24, paddingTop: 18 }}><PaymentBadges compact /></div>
+        <div style={{ borderTop: "1px solid rgba(255,255,255,.12)", marginTop: 24, paddingTop: 18, display: "flex", gap: 24, flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between" }}>
+          <div style={{ flex: "1 1 300px", minWidth: 260 }}><PaymentBadges compact /></div>
+          <div style={{ flex: "1 1 360px" }}>
+            <div style={{ fontWeight: 700, marginBottom: 10, textAlign: "center" }}>{lang === "de" ? "Partner" : lang === "en" ? "Partners" : "Partneri"}</div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 8 }}>
+              {[
+                { t: "Banja Vrujci", s: "banja-vrujci.net", href: "https://banja-vrujci.net", bg: "#0f3d2e" },
+                { t: "Izrada sajta", s: "izradasajta.rs", href: "https://www.izradasajta.rs", bg: "#15324f" },
+                { t: "SEO Hosting", s: "seohosting.rs", href: "https://seohosting.rs", bg: "#123a2a" },
+                { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", bg: "#1f6f8b" },
+                { t: "Mionica", s: "mionica.eu", href: "https://mionica.eu", bg: "#4a5a26" },
+              ].map((p) => (
+                <a key={p.href} href={p.href} target="_blank" rel="noopener"
+                  style={{ display: "block", textAlign: "center", background: p.bg, borderRadius: 10, padding: "12px 10px", color: "#fff", textDecoration: "none", lineHeight: 1.25 }}>
+                  <span style={{ fontWeight: 700, fontSize: ".9rem" }}>{p.t}</span>
+                  <span style={{ display: "block", fontSize: ".72rem", opacity: .8, marginTop: 2 }}>{p.s}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} turizamsrbija.com — {t("foot_rights")}</span>
           <span>Beograd · Srbija</span>
