@@ -83,16 +83,17 @@ export default function Footer() {
             <div style={{ fontWeight: 700, marginBottom: 10, textAlign: "center" }}>{lang === "de" ? "Partner" : lang === "en" ? "Partners" : "Partneri"}</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 8 }}>
               {[
-                { t: "Banja Vrujci", s: "banja-vrujci.net", href: "https://banja-vrujci.net", bg: "#0f3d2e" },
-                { t: "Izrada sajta", s: "izradasajta.rs", href: "https://www.izradasajta.rs", bg: "#15324f" },
-                { t: "SEO Hosting", s: "seohosting.rs", href: "https://seohosting.rs", bg: "#123a2a" },
-                { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", bg: "#1f6f8b" },
-                { t: "Mionica", s: "mionica.eu", href: "https://mionica.eu", bg: "#4a5a26" },
+                { t: "Banja Vrujci", s: "banja-vrujci.net", href: "https://banja-vrujci.net", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+                { t: "Izrada sajta", s: "izradasajta.rs", href: "https://www.izradasajta.rs", g: "linear-gradient(135deg,#2563eb,#7c3aed)", e: "🖥️" },
+                { t: "SEO Hosting", s: "seohosting.rs", href: "https://seohosting.rs", g: "linear-gradient(135deg,#f59e0b,#ef4444)", e: "🚀" },
+                { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", g: "linear-gradient(135deg,#06b6d4,#3b82f6)", e: "📈" },
+                { t: "Mionica", s: "mionica.eu", href: "https://mionica.eu", g: "linear-gradient(135deg,#84cc16,#16a34a)", e: "🌄" },
               ].map((p) => (
-                <a key={p.href} href={p.href} target="_blank" rel="noopener"
-                  style={{ display: "block", textAlign: "center", background: p.bg, borderRadius: 10, padding: "12px 10px", color: "#fff", textDecoration: "none", lineHeight: 1.25 }}>
-                  <span style={{ fontWeight: 700, fontSize: ".9rem" }}>{p.t}</span>
-                  <span style={{ display: "block", fontSize: ".72rem", opacity: .8, marginTop: 2 }}>{p.s}</span>
+                <a key={p.href} href={p.href} target="_blank" rel="noopener" className="partner-banner"
+                  style={{ background: p.g }}>
+                  <span className="partner-banner-icon" aria-hidden="true">{p.e}</span>
+                  <span style={{ fontWeight: 800, fontSize: ".95rem" }}>{p.t}</span>
+                  <span style={{ display: "block", fontSize: ".74rem", opacity: .92, marginTop: 2 }}>{p.s}</span>
                 </a>
               ))}
             </div>
