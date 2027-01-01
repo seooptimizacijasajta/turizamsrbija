@@ -89,6 +89,7 @@ export default function Footer() {
                 { t: "SEO Hosting", s: "seohosting.rs", href: "https://seohosting.rs", g: "linear-gradient(135deg,#f59e0b,#ef4444)", e: "🚀" },
                 { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", g: "linear-gradient(135deg,#06b6d4,#3b82f6)", e: "📈" },
                 { t: "Mionica", s: "mionica.eu", href: "https://mionica.eu", g: "linear-gradient(135deg,#84cc16,#16a34a)", e: "🌄" },
+      { t: "Divčibare smeštaj", s: "divcibare.org.rs", href: "https://www.divcibare.org.rs", g: "linear-gradient(135deg,#16a34a,#0ea5a4)", e: "🌲" },
               ].map((p) => (
                 <a key={p.href} href={p.href} target="_blank" rel="noopener" className="partner-banner"
                   style={{ background: p.g }}>
