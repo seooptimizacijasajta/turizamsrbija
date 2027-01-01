@@ -92,6 +92,9 @@ export default function Footer() {
       { t: "Divčibare smeštaj", s: "divcibare.org.rs", href: "https://www.divcibare.org.rs", g: "linear-gradient(135deg,#16a34a,#0ea5a4)", e: "🌲" },
       { t: "Banja Vrujci smeštaj", s: "banja-vrujci.org", href: "https://www.banja-vrujci.org", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
       { t: "Banja Vrujci privatni smeštaj", s: "banja-vrujci.net", href: "https://www.banja-vrujci.net", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+      { t: "Vrujci", s: "banja-vrujci.co.rs", href: "https://www.banja-vrujci.co.rs", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+      { t: "Vrujci Banja", s: "vrujci.org", href: "https://www.vrujci.org", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+      { t: "Banja Vrujci Srbija", s: "banjavrujci.eu", href: "https://www.banjavrujci.eu", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
               ].map((p) => (
                 <a key={p.href} href={p.href} target="_blank" rel="noopener" className="partner-banner"
                   style={{ background: p.g }}>
