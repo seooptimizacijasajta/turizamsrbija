@@ -90,6 +90,8 @@ export default function Footer() {
                 { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", g: "linear-gradient(135deg,#06b6d4,#3b82f6)", e: "📈" },
                 { t: "Mionica", s: "mionica.eu", href: "https://mionica.eu", g: "linear-gradient(135deg,#84cc16,#16a34a)", e: "🌄" },
       { t: "Divčibare smeštaj", s: "divcibare.org.rs", href: "https://www.divcibare.org.rs", g: "linear-gradient(135deg,#16a34a,#0ea5a4)", e: "🌲" },
+      { t: "Banja Vrujci smeštaj", s: "banja-vrujci.org", href: "https://www.banja-vrujci.org", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+      { t: "Banja Vrujci privatni smeštaj", s: "banja-vrujci.net", href: "https://www.banja-vrujci.net", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
               ].map((p) => (
                 <a key={p.href} href={p.href} target="_blank" rel="noopener" className="partner-banner"
                   style={{ background: p.g }}>
