@@ -84,6 +84,7 @@ export default function Footer() {
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 8 }}>
               {[
                 { t: "Banja Vrujci", s: "banja-vrujci.net", href: "https://banja-vrujci.net", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
+      { t: "Banja Vrujci apartmani", s: "banjavrujci.info", href: "https://www.banjavrujci.info", g: "linear-gradient(135deg,#0ea5a4,#14b86a)", e: "♨️" },
                 { t: "Izrada sajta", s: "izradasajta.rs", href: "https://www.izradasajta.rs", g: "linear-gradient(135deg,#2563eb,#7c3aed)", e: "🖥️" },
                 { t: "SEO Hosting", s: "seohosting.rs", href: "https://seohosting.rs", g: "linear-gradient(135deg,#f59e0b,#ef4444)", e: "🚀" },
                 { t: "Optimizacija sajta", s: "optimizacijasajta.org", href: "https://www.optimizacijasajta.org", g: "linear-gradient(135deg,#06b6d4,#3b82f6)", e: "📈" },
